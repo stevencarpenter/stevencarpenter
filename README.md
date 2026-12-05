@@ -10,7 +10,7 @@ Stay tuned, not feeling very promotional this evening.
 <!-- project-activity:start -->
 | Project | Weekly&nbsp;commits&nbsp;and&nbsp;releases&nbsp;in&nbsp;the&nbsp;last&nbsp;52&nbsp;weeks<br><img src="assets/activity/months.svg" width="468" height="14" alt="Month axis for the last 52 weeks"> | Latest version |
 | --- | --- | --- |
-| [**hippo**](https://github.com/stevencarpenter/hippo) | <img src="assets/activity/hippo.svg" width="468" height="24" alt="hippo: 448 commits and 77 releases in the last 52 weeks"> | [`v0.41.4`](https://github.com/stevencarpenter/hippo/releases/tag/v0.41.4) |
+| [**hippo**](https://github.com/stevencarpenter/hippo) | <img src="assets/activity/hippo.svg" width="468" height="24" alt="hippo: 449 commits and 77 releases in the last 52 weeks"> | [`v0.41.4`](https://github.com/stevencarpenter/hippo/releases/tag/v0.41.4) |
 | [**dotfiles-manager**](https://github.com/stevencarpenter/dotfiles-manager) | <img src="assets/activity/dotfiles-manager.svg" width="468" height="24" alt="dotfiles-manager: 86 commits and 0 releases in the last 52 weeks"> | [`main`](https://github.com/stevencarpenter/dotfiles-manager/tree/main) |
 | [**dotfiles**](https://github.com/stevencarpenter/dotfiles) | <img src="assets/activity/dotfiles.svg" width="468" height="24" alt="dotfiles: 270 commits and 0 releases in the last 52 weeks"> | [`main`](https://github.com/stevencarpenter/dotfiles/tree/main) |
 | [**agents**](https://github.com/stevencarpenter/agents) | <img src="assets/activity/agents.svg" width="468" height="24" alt="agents: 53 commits and 0 releases in the last 52 weeks"> | [`main`](https://github.com/stevencarpenter/agents/tree/main) |
